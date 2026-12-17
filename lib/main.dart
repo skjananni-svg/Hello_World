@@ -24,52 +24,33 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomePageState extends State<HomePage> {
-  // State: the data that can change
   int count = 0;
-
-  // Functions that handle the clicks
-  void increase() {
-    setState(() {
-      count++;
-    });
-  }
-
-  void decrease() {
-    setState(() {
-      if (count > 0) count--;
-    });
-  }
-
-  void reset() {
-    setState(() {
-      count = 0;
-    });
-  }
 
   @override
   Widget build(BuildContext context) {
-    // Values worked out from the state
-    final String message = count == 0 ? 'Hello World' : 'You are clicking!';
-    final Color color = count >= 5 ? Colors.green : Colors.blue;
-
     return Scaffold(
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Text(message, style: TextStyle(fontSize: 28, color: color)),
+            const Text(
+              'Hello World',
+              style: TextStyle(
+                fontSize: 32,
+                fontWeight: FontWeight.bold,
+                color: Colors.blue,
+              ),
+            ),
             const SizedBox(height: 20),
-            Text('$count', style: const TextStyle(fontSize: 48)),
+            Text('Button pressed $count times'),
             const SizedBox(height: 20),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                ElevatedButton(onPressed: decrease, child: const Text('-')),
-                const SizedBox(width: 10),
-                ElevatedButton(onPressed: increase, child: const Text('+')),
-                const SizedBox(width: 10),
-                TextButton(onPressed: reset, child: const Text('Reset')),
-              ],
+            ElevatedButton(
+              onPressed: () {
+                setState(() {
+                  count++;
+                });
+              },
+              child: const Text('Press Me'),
             ),
           ],
         ),
