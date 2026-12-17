@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # hello_world
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Hello_World
+creating a simple 'Hello World' app, Adding Widget and Integrating Dart code in it to handle button clicks and update the UI dynamically.
+>>>>>>> 88f13df4f2225b98a261251c5c0f9b4cf189adb5
